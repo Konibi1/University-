@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Course Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay">
+      <h1>Course Registration</h1>
+      <p>Register for your semester courses below.</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="faculties.html">Faculties</a>
+    <a href="admission.html">Admission</a>
+    <a href="course.html">Courses</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Registration Form</h2>
+      <form action="#" method="post" class="card" style="max-width: 600px; margin: auto;">
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="matric">Matric Number:</label><br>
+        <input type="text" id="matric" name="matric" required><br><br>
+
+        <label for="department">Department:</label><br>
+        <input type="text" id="department" name="department" required><br><br>
+
+        <label for="courses">Select Courses:</label><br>
+        <select id="courses" name="courses[]" multiple required>
+          <option value="ENG101">ENG101 - Communication Skills</option>
+          <option value="CSC201">CSC201 - Data Structures</option>
+          <option value="MAT202">MAT202 - Linear Algebra</option>
+          <option value="PHY203">PHY203 - Electricity & Magnetism</option>
+          <option value="ECO204">ECO204 - Microeconomics</option>
+        </select><br><br>
+
+        <button type="submit" class="btn">Submit Registration</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Bright Future University</p>
+  </footer>
+</body>
+</html>
